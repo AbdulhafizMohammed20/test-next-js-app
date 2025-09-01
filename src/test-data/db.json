@@ -1,0 +1,387 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "employeeId": "EMP001",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@company.com",
+      "password": "$2b$10$exampleHashedPassword123",
+      "role": "employee",
+      "department": "Engineering",
+      "position": "Software Developer",
+      "profilePicture": "/default-avatar.png",
+      "status": "active",
+      "hireDate": "2022-01-15",
+      "phone": "+1-555-0101",
+      "dateOfBirth": "1990-05-20",
+      "emergencyContact": {
+        "name": "Jane Doe",
+        "relationship": "Spouse",
+        "phone": "+1-555-0102"
+      },
+      "skills": ["JavaScript", "React", "Node.js"],
+      "createdAt": "2022-01-15T08:00:00Z",
+      "updatedAt": "2023-10-15T14:30:00Z"
+    },
+    {
+      "id": 2,
+      "employeeId": "EMP002",
+      "firstName": "Sarah",
+      "lastName": "Wilson",
+      "email": "sarah.wilson@company.com",
+      "password": "$2b$10$exampleHashedPassword456",
+      "role": "supervisor",
+      "department": "Engineering",
+      "position": "Senior Software Developer",
+      "profilePicture": "/default-avatar.png",
+      "status": "active",
+      "hireDate": "2020-03-10",
+      "phone": "+1-555-0103",
+      "dateOfBirth": "1988-11-12",
+      "emergencyContact": {
+        "name": "Mike Wilson",
+        "relationship": "Spouse",
+        "phone": "+1-555-0104"
+      },
+      "skills": ["JavaScript", "React", "Node.js", "Team Leadership"],
+      "createdAt": "2020-03-10T09:15:00Z",
+      "updatedAt": "2023-10-16T10:45:00Z"
+    },
+    {
+      "id": 3,
+      "employeeId": "EMP003",
+      "firstName": "Michael",
+      "lastName": "Chen",
+      "email": "michael.chen@company.com",
+      "password": "$2b$10$exampleHashedPassword789",
+      "role": "admin",
+      "department": "HR",
+      "position": "HR Manager",
+      "profilePicture": "/default-avatar.png",
+      "status": "active",
+      "hireDate": "2019-08-22",
+      "phone": "+1-555-0105",
+      "dateOfBirth": "1985-02-28",
+      "emergencyContact": {
+        "name": "Lisa Chen",
+        "relationship": "Spouse",
+        "phone": "+1-555-0106"
+      },
+      "skills": ["HR Management", "Recruitment", "Employee Relations"],
+      "createdAt": "2019-08-22T10:30:00Z",
+      "updatedAt": "2023-10-17T16:20:00Z"
+    },
+    {
+      "id": 4,
+      "employeeId": "EMP004",
+      "firstName": "Emily",
+      "lastName": "Rodriguez",
+      "email": "emily.rodriguez@company.com",
+      "password": "$2b$10$exampleHashedPassword012",
+      "role": "employee",
+      "department": "Marketing",
+      "position": "Marketing Specialist",
+      "profilePicture": "/default-avatar.png",
+      "status": "active",
+      "hireDate": "2022-06-05",
+      "phone": "+1-555-0107",
+      "dateOfBirth": "1993-09-17",
+      "emergencyContact": {
+        "name": "Carlos Rodriguez",
+        "relationship": "Spouse",
+        "phone": "+1-555-0108"
+      },
+      "skills": ["Digital Marketing", "Content Creation", "Social Media"],
+      "createdAt": "2022-06-05T11:20:00Z",
+      "updatedAt": "2023-10-15T09:45:00Z"
+    }
+  ],
+  "evaluationCycles": [
+    {
+      "id": 1,
+      "name": "Q3 2023 Performance Review",
+      "description": "Quarterly performance evaluation for Q3 2023",
+      "startDate": "2023-07-01",
+      "endDate": "2023-09-30",
+      "evaluationDeadline": "2023-10-15",
+      "isActive": true,
+      "participantCount": 4,
+      "createdAt": "2023-06-25T08:00:00Z",
+      "updatedAt": "2023-10-01T14:30:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Q4 2023 Performance Review",
+      "description": "Quarterly performance evaluation for Q4 2023",
+      "startDate": "2023-10-01",
+      "endDate": "2023-12-31",
+      "evaluationDeadline": "2024-01-15",
+      "isActive": false,
+      "participantCount": 0,
+      "createdAt": "2023-09-25T09:15:00Z",
+      "updatedAt": "2023-09-25T09:15:00Z"
+    }
+  ],
+  "evaluations": [
+    {
+      "id": 1,
+      "cycleId": 1,
+      "employeeId": 1,
+      "evaluatorId": 2,
+      "status": "completed",
+      "finalScore": 87,
+      "submittedAt": "2023-10-05T14:30:00Z",
+      "createdAt": "2023-09-15T10:00:00Z",
+      "updatedAt": "2023-10-05T14:30:00Z",
+      "answers": [
+        {
+          "questionId": 1,
+          "rating": 4,
+          "comments": "John consistently delivers high-quality code with minimal bugs."
+        },
+        {
+          "questionId": 2,
+          "rating": 5,
+          "comments": "Excellent team player, always willing to help colleagues."
+        }
+      ],
+      "overallComments": "John has shown significant improvement this quarter and has taken on more complex tasks successfully."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "id": 1,
+      "text": "Quality of work and attention to detail",
+      "description": "How would you rate the quality and accuracy of work produced?",
+      "category": "work_quality",
+      "weight": 1.2,
+      "active": true
+    },
+    {
+      "id": 2,
+      "text": "Teamwork and collaboration",
+      "description": "How effectively does the employee collaborate with team members?",
+      "category": "teamwork",
+      "weight": 1.0,
+      "active": true
+    },
+    {
+      "id": 3,
+      "text": "Communication skills",
+      "description": "How clearly and effectively does the employee communicate?",
+      "category": "communication",
+      "weight": 1.0,
+      "active": true
+    },
+    {
+      "id": 4,
+      "text": "Problem-solving ability",
+      "description": "How effectively does the employee identify and solve problems?",
+      "category": "problem_solving",
+      "weight": 1.1,
+      "active": true
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 1,
+      "type": "evaluation",
+      "title": "Evaluation Reminder",
+      "message": "Your self-evaluation for Q3 2023 is due in 3 days",
+      "read": false,
+      "link": "/dashboard/self-evaluation",
+      "createdAt": "2023-10-12T09:30:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "type": "message",
+      "title": "New Message",
+      "message": "You received a new message from Sarah Wilson",
+      "read": true,
+      "link": "/dashboard?chat=1",
+      "createdAt": "2023-10-10T14:22:00Z"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "type": "approval",
+      "title": "Approval Required",
+      "message": "John Doe has submitted his self-evaluation for review",
+      "read": false,
+      "link": "/dashboard/supervisor/evaluations/1",
+      "createdAt": "2023-10-05T15:45:00Z"
+    }
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "isGroup": false,
+      "name": null,
+      "participants": [1, 2],
+      "lastMessage": "Thanks for the feedback on my evaluation!",
+      "lastMessageAt": "2023-10-16T11:30:00Z",
+      "unreadCount": 0,
+      "createdAt": "2023-09-10T14:20:00Z",
+      "updatedAt": "2023-10-16T11:30:00Z"
+    },
+    {
+      "id": 2,
+      "isGroup": true,
+      "name": "Engineering Team",
+      "participants": [1, 2, 3],
+      "lastMessage": "Reminder: Team meeting tomorrow at 10 AM",
+      "lastMessageAt": "2023-10-17T09:15:00Z",
+      "unreadCount": 1,
+      "createdAt": "2023-08-15T10:00:00Z",
+      "updatedAt": "2023-10-17T09:15:00Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "conversationId": 1,
+      "senderId": 2,
+      "content": "Hi John, I've completed your performance evaluation for Q3.",
+      "createdAt": "2023-10-15T14:30:00Z",
+      "read": true
+    },
+    {
+      "id": 2,
+      "conversationId": 1,
+      "senderId": 1,
+      "content": "Thanks Sarah! When can we discuss it?",
+      "createdAt": "2023-10-15T14:35:00Z",
+      "read": true
+    },
+    {
+      "id": 3,
+      "conversationId": 1,
+      "senderId": 2,
+      "content": "How about tomorrow at 2 PM?",
+      "createdAt": "2023-10-15T14:40:00Z",
+      "read": true
+    },
+    {
+      "id": 4,
+      "conversationId": 1,
+      "senderId": 1,
+      "content": "That works for me. Thanks for the feedback on my evaluation!",
+      "createdAt": "2023-10-16T11:30:00Z",
+      "read": true
+    },
+    {
+      "id": 5,
+      "conversationId": 2,
+      "senderId": 2,
+      "content": "Team, don't forget we have a code review session today at 3 PM",
+      "createdAt": "2023-10-16T10:15:00Z",
+      "read": true
+    },
+    {
+      "id": 6,
+      "conversationId": 2,
+      "senderId": 3,
+      "content": "I'll be joining remotely today",
+      "createdAt": "2023-10-16T10:20:00Z",
+      "read": true
+    },
+    {
+      "id": 7,
+      "conversationId": 2,
+      "senderId": 2,
+      "content": "Reminder: Team meeting tomorrow at 10 AM",
+      "createdAt": "2023-10-17T09:15:00Z",
+      "read": false
+    }
+  ],
+  "performanceData": {
+    "employee": {
+      "currentScore": 87,
+      "previousScore": 82,
+      "completedEvaluations": 3,
+      "goals": {
+        "completed": 4,
+        "total": 6
+      },
+      "historicalData": [
+        {
+          "quarter": "Q1 2023",
+          "score": 78
+        },
+        {
+          "quarter": "Q2 2023",
+          "score": 82
+        },
+        {
+          "quarter": "Q3 2023",
+          "score": 87
+        }
+      ],
+      "recentEvaluations": [
+        {
+          "id": 1,
+          "cycleName": "Q3 2023 Performance Review",
+          "completedDate": "2023-10-05",
+          "evaluator": "Sarah Wilson",
+          "finalScore": 87
+        }
+      ],
+      "recentFeedback": [
+        {
+          "from": "Sarah Wilson",
+          "date": "2023-10-05",
+          "rating": 4,
+          "comment": "Excellent progress on the new authentication system."
+        }
+      ]
+    },
+    "supervisor": {
+      "teamName": "Engineering Team",
+      "teamMembers": [
+        {
+          "id": 1,
+          "name": "John Doe",
+          "position": "Software Developer",
+          "evaluationStatus": "completed",
+          "evaluationProgress": 100,
+          "currentScore": 87
+        },
+        {
+          "id": 4,
+          "name": "Emily Rodriguez",
+          "position": "Marketing Specialist",
+          "evaluationStatus": "in-progress",
+          "evaluationProgress": 60,
+          "currentScore": null
+        }
+      ],
+      "pendingEvaluations": 1,
+      "completionRate": 50,
+      "averagePerformance": 87,
+      "performanceDistribution": {
+        "excellent": 25,
+        "good": 50,
+        "average": 25,
+        "needs-improvement": 0,
+        "poor": 0
+      }
+    },
+    "admin": {
+      "totalEmployees": 4,
+      "activeCycles": 1,
+      "completionRate": 25,
+      "currentCycles": [
+        {
+          "id": 1,
+          "name": "Q3 2023 Performance Review",
+          "status": "active",
+          "participantCount": 4,
+          "endDate": "2023-09-30"
+        }
+      ]
+    }
+  }
+}

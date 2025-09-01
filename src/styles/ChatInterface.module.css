@@ -1,0 +1,99 @@
+/* components/ChatInterface.module.css */
+.chatInterface {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 350px;
+  height: 450px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.chatInterface.expanded {
+  width: 700px;
+  height: 500px;
+}
+
+.chatHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  background-color: #f8fafc;
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+}
+
+.headerLeft h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.activeConversation {
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-top: 0.25rem;
+}
+
+.headerRight {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.expandBtn, .closeBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  color: #64748b;
+}
+
+.expandBtn:hover, .closeBtn:hover {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.chatContent {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.messagePanel {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  border-left: 1px solid #e5e7eb;
+}
+
+@media (max-width: 768px) {
+  .chatInterface {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+  }
+  
+  .chatInterface.expanded {
+    width: 100%;
+    height: 100%;
+  }
+}
